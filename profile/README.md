@@ -1,6 +1,6 @@
 # Selflyx
 
-We take AI agents from demo to production.
+Making AI agents reliable in production.
 
 ## Open source
 
